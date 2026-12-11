@@ -1,0 +1,12 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Atelier",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "atelier",
+      "cwd": "${workspaceFolder}"
+    }
+  ]
+}
